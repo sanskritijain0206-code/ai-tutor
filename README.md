@@ -6,6 +6,12 @@ most one matching diagram, and highlights the lines behind it on the real textbo
 
 Everything runs on your own computer with free tools: FastAPI, PyMuPDF, NumPy and Ollama.
 
+## Demo video
+
+[![Watch the demo: a question, its answer with one diagram, and the highlighted proof on the textbook page](docs/demo.jpg)](https://sanskritijain0206-code.github.io/ai-tutor/)
+
+[**Watch the demo**](https://sanskritijain0206-code.github.io/ai-tutor/) (3 min 30 s, captions, no sound)
+
 ## Run it
 
 Needs Python 3.12 or newer and [Ollama](https://ollama.com), which must be open.
