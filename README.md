@@ -123,6 +123,11 @@ Measured on a MacBook Pro with `llama3.2:3b` and `nomic-embed-text`.
 |---|---|---|
 | 22 test questions, used to choose the limits | 21/22 | 22/22 |
 | 12 extra questions, not used to choose the limits | 11/12 | 12/12 |
+| 9 generic and hostile questions | 8/9 | 8/9 |
+
+In the last row, "What is an echo?" counts as wrong only because the test looks for "reflect"
+and the answer says "bounced back". "What is vibration?" shows the rubber band, although the
+test expects no diagram.
 
 **Before and after each change** (22 test questions)
 
