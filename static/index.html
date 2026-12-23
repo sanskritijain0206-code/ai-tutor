@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proofmark, the tutor that shows its source</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><rect width='8' height='8' fill='%23dcff3c'/></svg>">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="desk">
+
+    <section class="talk" aria-label="Conversation">
+      <header class="top">
+        <h1>Proof<mark>mark</mark></h1>
+        <button id="change" class="quiet" hidden>Change chapter</button>
+      </header>
+
+      <div id="log" class="log" aria-live="polite">
+        <div id="welcome" class="welcome">
+          <h2>Ask your chapter.<br>See the <mark>proof</mark> on the page.</h2>
+          <p>Every answer comes only from the PDF you add, and the lines behind it are highlighted on the real page.</p>
+        </div>
+      </div>
+
+      <form id="ask" class="ask">
+        <label for="question" class="hidden">Your question</label>
+        <input id="question" autocomplete="off" maxlength="500" placeholder="Add a chapter to start asking" disabled>
+        <button id="send" disabled>Ask</button>
+      </form>
+    </section>
+
+    <section class="book" id="book" aria-label="Chapter page">
+      <label id="drop" class="drop">
+        <input id="file" type="file" accept="application/pdf,.pdf">
+        <strong id="drop-title">Add a chapter PDF</strong>
+        <span id="drop-note">Drop it here or click to choose. Up to 20 MB.</span>
+      </label>
+
+      <div id="viewer" class="viewer" hidden>
+        <div class="viewer-bar">
+          <span id="page-label"></span>
+          <span id="page-turns" class="page-turns"></span>
+          <button id="close-book" class="quiet">Close page</button>
+        </div>
+        <div class="sheet-scroll">
+          <div id="sheet" class="sheet"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
