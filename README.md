@@ -164,7 +164,9 @@ by one.
 - For musical instruments the model adds how a trumpet and a reed vibrate, which the chapter
   does not describe. This is why the red underline exists. It also marks some correct sentences.
 - "How far must a wall be to hear an echo?" stops at 34.4 m, the way there and back, and
-  misses the last step (17.2 m). The underline does not catch this.
+  misses the last step (17.2 m). The underline does not catch this. Two other prompts were
+  tried on all questions. Both gave a wrong distance (34.4 m and 1026 m) and made some other
+  answers worse, so the prompt stayed.
 
 Run them yourself:
 
@@ -172,6 +174,8 @@ Run them yourself:
 python -m pytest                              # quick, does not need Ollama
 python -m scripts.evaluate_search Sound.pdf   # chunk sizes, search types, scores
 python -m scripts.evaluate_answers Sound.pdf  # all 22 questions, about a minute
+python -m scripts.evaluate_answers Sound.pdf tests/unseen.json      # 12 extra questions
+python -m scripts.evaluate_answers Sound.pdf tests/edge_cases.json  # generic and hostile ones
 ```
 
 ## Edge cases
