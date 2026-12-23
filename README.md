@@ -156,7 +156,8 @@ highlighted passage stays short and the model has less text to read.
 - `MIN_SUPPORT = 0.7`. An answer sentence is underlined in red when under 70% of its key
   words are in the source passages.
 
-**What the scores hide.** The script only looks for key words, so every answer was also read by hand.
+**What the scores hide.** The script only looks for key words, so the answers were also read one
+by one.
 
 - A reworded prompt scored 12/12 on the extra questions, but one answer said sound bounces off
   a wall "at 90 degrees". The earlier prompt was put back.
