@@ -10,7 +10,7 @@ Everything runs on your own computer with free tools: FastAPI, PyMuPDF, NumPy an
 
 [![Watch the demo: a question, its answer with one diagram, and the highlighted proof on the textbook page](docs/demo.jpg)](https://sanskritijain0206-code.github.io/ai-tutor/)
 
-[**Watch the demo**](https://sanskritijain0206-code.github.io/ai-tutor/) (3 min 30 s, captions, no sound)
+[**Watch the demo**](https://sanskritijain0206-code.github.io/ai-tutor/) (2 min 48 s, captions, no sound)
 
 ## Run it
 
