@@ -1,0 +1,12 @@
+.venv/
+data/*/
+.env
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# The textbook chapter belongs to NCERT, so it is not published here
+*.pdf
+
+# Personal notes
+notes/
